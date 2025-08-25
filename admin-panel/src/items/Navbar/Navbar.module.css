@@ -1,0 +1,53 @@
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8rem 2rem;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #333;
+  text-decoration: none;
+  font-family: sans-serif;
+}
+
+
+.brand :hover {
+  color: #4a90e2;
+}
+
+.searchBox {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.searchBox input {
+  padding: 0.4rem 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.searchBox button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  background: #4a90e2;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.searchBox button:hover {
+  background: #357abd;
+}
